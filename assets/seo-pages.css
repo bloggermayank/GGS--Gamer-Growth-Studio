@@ -155,3 +155,13 @@ footer nav a:hover{color:var(--lime)}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+/* Guide/article pages */
+.article{max-width:860px}
+.article section{scroll-margin-top:6rem}
+.article p{color:#e6e8e1}
+.toc{background:var(--panel);border:1px solid var(--line);padding:1.1rem 1.3rem;margin:1.8rem 0;clip-path:var(--clip)}
+.toc p{margin:0 0 .6rem;font-weight:850;color:var(--text)}
+.toc ol{margin:0;padding-left:1.25rem;display:grid;gap:.3rem}
+.toc a{display:inline-flex;align-items:center;min-height:32px;color:var(--muted)}
+.toc a:hover{color:var(--lime)}
