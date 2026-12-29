@@ -144,9 +144,52 @@
     <script type="module" crossorigin src="/assets/index-bewiyyuy.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-b7gu81kw.css">
       <!-- Basic SEO foundation: metadata, structured data and crawler directives. -->
+    <style>
+      /* Visible homepage service index: crawlable internal links below the app,
+         styled to match the current GGS identity. */
+      .ggs-explore{background:#0A0B0E;color:#F5F5F2;border-top:1px solid rgba(163,240,26,.35);font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif}
+      .ggs-explore__inner{width:min(1160px,calc(100% - 2rem));margin-inline:auto;padding:3.5rem 0 2.5rem}
+      .ggs-explore__eyebrow{color:#A3F01A;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.75rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .75rem}
+      .ggs-explore h2{font-family:"Outfit",ui-sans-serif,system-ui,sans-serif;font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:700;line-height:1.1;letter-spacing:-.02em;margin:0 0 .75rem;text-wrap:balance}
+      .ggs-explore__lede{color:#C9CCC4;max-width:44rem;margin:0 0 2rem;line-height:1.65}
+      .ggs-explore__list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(245,245,242,.14)}
+      .ggs-explore__list li{border-bottom:1px solid rgba(245,245,242,.14)}
+      .ggs-explore__link{display:grid;grid-template-columns:3.5rem minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1.15rem .25rem;color:#F5F5F2;text-decoration:none;min-height:44px}
+      .ggs-explore__num{color:#A3F01A;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.85rem}
+      .ggs-explore__name{font-family:"Outfit",ui-sans-serif,system-ui,sans-serif;font-size:clamp(1.1rem,2.2vw,1.45rem);font-weight:600;line-height:1.25}
+      .ggs-explore__desc{display:block;color:#C9CCC4;font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif;font-size:.95rem;font-weight:400;line-height:1.55;margin-top:.3rem;max-width:42rem}
+      .ggs-explore__arrow{color:#A3F01A;font-size:1.25rem;line-height:1}
+      .ggs-explore__link:hover .ggs-explore__name{color:#A3F01A}
+      .ggs-explore a:focus-visible{outline:3px solid #A3F01A;outline-offset:3px}
+      .ggs-explore__meta{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;margin-top:1.6rem}
+      .ggs-explore__meta a{color:#C9CCC4;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-size:.95rem}
+      .ggs-explore__meta a:hover{color:#A3F01A;text-decoration:underline;text-underline-offset:.2em}
+      @media(max-width:640px){.ggs-explore__inner{padding:2.6rem 0 2rem}.ggs-explore__link{grid-template-columns:2.4rem minmax(0,1fr) auto;gap:.7rem;padding:1rem .1rem}}
+      @media(prefers-reduced-motion:reduce){.ggs-explore *{transition:none!important;animation:none!important}}
+    </style>
   </head>
   <body class="bg-[#0A0B0E] text-[#F5F5F2] antialiased selection:bg-[#A3F01A] selection:text-[#0A0B0E]">
     <div id="root"></div>
+    <section class="ggs-explore" aria-labelledby="ggs-explore-heading">
+      <div class="ggs-explore__inner">
+        <p class="ggs-explore__eyebrow">Explore Gamer Growth Studio</p>
+        <h2 id="ggs-explore-heading">Gaming creator services in India</h2>
+        <p class="ggs-explore__lede">Start with the service that matches your stage, or compare all <a href="/services/" style="color:#A3F01A;text-underline-offset:.2em">gaming creator services</a> before you DM GROW. Brand deals are never guaranteed; the work is about becoming easier for relevant brands to evaluate.</p>
+        <ol class="ggs-explore__list">
+          <li><a class="ggs-explore__link" href="/services/creator-audit/"><span class="ggs-explore__num">01</span><span><span class="ggs-explore__name">Gaming Creator Channel Audit</span><span class="ggs-explore__desc">See how sponsors are likely to judge your positioning, audience value and channel presentation.</span></span><span class="ggs-explore__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="ggs-explore__link" href="/services/media-kit-pitch-preparation/"><span class="ggs-explore__num">02</span><span><span class="ggs-explore__name">Media Kit &amp; Pitch Preparation</span><span class="ggs-explore__desc">Package your audience, content formats and brand fit into material a brand team can review quickly.</span></span><span class="ggs-explore__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="ggs-explore__link" href="/services/sponsorship-strategy-brand-outreach/"><span class="ggs-explore__num">03</span><span><span class="ggs-explore__name">Sponsorship Strategy &amp; Brand Outreach</span><span class="ggs-explore__desc">Research relevant gaming and technology brands and approach them with tailored, professional pitches.</span></span><span class="ggs-explore__arrow" aria-hidden="true">→</span></a></li>
+          <li><a class="ggs-explore__link" href="/services/monetisation-growth-strategy/"><span class="ggs-explore__num">04</span><span><span class="ggs-explore__name">Monetisation &amp; Growth Strategy</span><span class="ggs-explore__desc">Decide where sponsorships fit in a wider, practical income and growth plan for your channel.</span></span><span class="ggs-explore__arrow" aria-hidden="true">→</span></a></li>
+        </ol>
+        <nav class="ggs-explore__meta" aria-label="More from Gamer Growth Studio">
+          <a href="/services/">All services</a>
+          <a href="/about/">About Gamer Growth Studio</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms</a>
+        </nav>
+      </div>
+    </section>
     <noscript>
       <main id="no-script-content">
         <h1>Gaming creator sponsorship support for Indian creators</h1>
