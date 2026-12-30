@@ -145,6 +145,12 @@
     <link rel="stylesheet" crossorigin href="/assets/index-b7gu81kw.css">
       <!-- Basic SEO foundation: metadata, structured data and crawler directives. -->
     <style>
+      /* Reserve the first viewport for the compiled app before it mounts.
+         Without this, the static service index below paints at the top and is
+         pushed down the full page height when the app renders (CLS ~1.0).
+         The mounted app is far taller than one viewport, so this min-height
+         adds no blank gap in the final layout. */
+      #root{min-height:100vh;min-height:100svh;background:#0A0B0E}
       /* Visible homepage service index: crawlable internal links below the app,
          styled to match the current GGS identity. */
       .ggs-explore{background:#0A0B0E;color:#F5F5F2;border-top:1px solid rgba(163,240,26,.35);font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif}
@@ -162,7 +168,8 @@
       .ggs-explore__link:hover .ggs-explore__name{color:#A3F01A}
       .ggs-explore a:focus-visible{outline:3px solid #A3F01A;outline-offset:3px}
       .ggs-explore__meta{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;margin-top:1.6rem}
-      .ggs-explore__meta a{color:#C9CCC4;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-size:.95rem}
+      .ggs-explore__lede a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+      .ggs-explore__meta a{color:#C9CCC4;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;display:inline-flex;align-items:center;min-height:44px;font-size:.95rem}
       .ggs-explore__meta a:hover{color:#A3F01A;text-decoration:underline;text-underline-offset:.2em}
       @media(max-width:640px){.ggs-explore__inner{padding:2.6rem 0 2rem}.ggs-explore__link{grid-template-columns:2.4rem minmax(0,1fr) auto;gap:.7rem;padding:1rem .1rem}}
       @media(prefers-reduced-motion:reduce){.ggs-explore *{transition:none!important;animation:none!important}}
